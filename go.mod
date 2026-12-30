@@ -3,11 +3,11 @@ module github.com/pivotal-cf/spring-cloud-services-cli-plugin
 go 1.26.7
 
 require (
-	code.cloudfoundry.org/bytefmt v0.102.0
+	code.cloudfoundry.org/bytefmt v0.103.0
 	code.cloudfoundry.org/cli v7.1.0+incompatible
 	github.com/fatih/color v1.19.0
-	github.com/onsi/ginkgo/v2 v2.39.1
-	github.com/onsi/gomega v1.47.1
+	github.com/onsi/ginkgo/v2 v2.40.0
+	github.com/onsi/gomega v1.47.2
 )
 
 require (
